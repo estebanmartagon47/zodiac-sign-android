@@ -5,7 +5,7 @@
     <color name="white">#FFFFFFFF</color>
 
     <!-- Colores de MyZodiac (formato #AARRGGBB: AA = opacidad) -->
-    <color name="fondo">#CEC1F6</color>              <!-- lavanda : fondo de las pantallas -->
+    <color name="fondo">#E2DCF6</color>              <!-- lavanda : fondo de las pantallas -->
     <color name="primario">#FF4A2C82</color>         <!-- morado noche: botones y títulos -->
     <color name="dorado">#FFC08A00</color>           <!-- dorado: color de la imagen del signo -->
     <color name="texto_principal">#FF1D1B20</color>  <!-- negro: textos normales -->
