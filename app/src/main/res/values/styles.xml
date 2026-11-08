@@ -9,7 +9,7 @@
         <item name="android:gravity">center</item>
     </style>
 
-    <!-- HERENCIA POR EL NOMBRE: "Titulo.Signo" hereda TODO de "Titulo"
+    <!-- HERENCIA POR EL NOMBRE: "Titulo.Signo" hereda las propiedades de "Titulo"
          y solo cambia o añade estas propiedades. -->
     <style name="Titulo.Signo">
         <item name="android:textSize">28sp</item>
