@@ -1,5 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- De la plantilla -->
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Colores de MyZodiac (formato #AARRGGBB: AA = opacidad) -->
+    <color name="fondo">#CEC1F6</color>              <!-- lavanda : fondo de las pantallas -->
+    <color name="primario">#FF4A2C82</color>         <!-- morado noche: botones y títulos -->
+    <color name="dorado">#FFC08A00</color>           <!-- dorado: color de la imagen del signo -->
+    <color name="texto_principal">#FF1D1B20</color>  <!-- negro: textos normales -->
+    <color name="texto_secundario">#FF5F5A66</color> <!-- gris: textos de ayuda -->
+    <color name="texto_boton">#FFFFFFFF</color>      <!-- blanco: texto de los botones -->
+    <color name="error">#FFB3261E</color>            <!-- rojo: fondo de la notificación de error -->
 </resources>
