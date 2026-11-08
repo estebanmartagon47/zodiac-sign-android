@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Títulos: "Fecha de nacimiento:" y "Tienes X años" -->
+    <style name="Titulo">
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/primario</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <!-- HERENCIA POR EL NOMBRE: "Titulo.Signo" hereda TODO de "Titulo"
+         y solo cambia o añade estas propiedades. -->
+    <style name="Titulo.Signo">
+        <item name="android:textSize">28sp</item>
+        <item name="android:textAllCaps">true</item>      <!-- "ERES LIBRA", como en el boceto -->
+        <item name="android:letterSpacing">0.1</item>     <!-- letras un poco separadas -->
+    </style>
+
+    <!-- Texto normal (el cuadro de la fecha) -->
+    <style name="TextoNormal">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/texto_principal</item>
+    </style>
+
+    <!-- HERENCIA CON parent: los estilos de Android (Material) se heredan con parent.
+         Lo usa el tema para TODOS los botones (materialButtonStyle). -->
+    <style name="BotonMyZodiac" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/primario</item>
+        <item name="android:textColor">@color/texto_boton</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:minWidth">160dp</item>
+    </style>
+</resources>

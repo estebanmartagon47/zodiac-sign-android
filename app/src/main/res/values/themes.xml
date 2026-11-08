@@ -1,9 +1,19 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.MyZodiac" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+
+    <!-- TEMA BASE de la app. Hereda (parent) del tema claro de Material 3 sin barra de título
+         y cambia solo lo que queremos. Cada <item> es una propiedad del tema. -->
+    <style name="Base.Theme.MyZodiac" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primario</item>              <!-- color principal (calendario, cursor...) -->
+        <item name="colorOnPrimary">@color/texto_boton</item>         <!-- texto sobre el color principal -->
+        <item name="android:colorBackground">@color/fondo</item>      <!-- fondo de los componentes -->
+        <item name="android:windowBackground">@color/fondo</item>     <!-- fondo de todas las pantallas -->
+        <item name="android:textColorPrimary">@color/texto_principal</item>
+        <item name="android:statusBarColor">@color/primario</item>    <!-- barra de estado morada -->
+        <item name="android:windowLightStatusBar">false</item>        <!-- iconos blancos en la barra de estado -->
+        <!-- Todos los botones de la app usan este estilo sin ponerlo uno a uno -->
+        <item name="materialButtonStyle">@style/BotonMyZodiac</item>
     </style>
 
+    <!-- Tema que se aplica en el Manifest. Hereda de Base.Theme.MyZodiac. -->
     <style name="Theme.MyZodiac" parent="Base.Theme.MyZodiac" />
 </resources>
