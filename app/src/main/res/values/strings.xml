@@ -1,3 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Nombre de la app (lo usa el Manifest) -->
     <string name="app_name">MyZodiac</string>
+
+    <!-- Pantalla 1 -->
+    <string name="titulo_fecha">Fecha de nacimiento:</string>
+    <string name="hint_fecha">dd/mm/aaaa</string>
+    <string name="calcular">Calcular</string>
+
+    <!-- Mensajes de la notificación de error -->
+    <string name="error_vacia">Introduce tu fecha de nacimiento</string>
+    <string name="error_formato">Fecha incorrecta: usa el formato dd/mm/aaaa</string>
+    <string name="error_futura">La fecha de nacimiento no puede ser posterior a hoy</string>
+
+    <!-- Pantalla 2 -->
+    <string name="volver">Volver</string>
+    <!-- %1$s = nombre del signo. El estilo lo pone en mayúsculas: "ERES LIBRA" -->
+    <string name="texto_signo">Eres %1$s</string>
+    <!-- Descripción de la imagen para el lector de pantalla -->
+    <string name="descripcion_signo">Símbolo del signo %1$s</string>
+
+    <!-- plurals = un texto distinto según la cantidad: "1 año" / "25 años".
+         %1$d = hueco para un NÚMERO entero (d de "dígito"; %1$s era para textos). -->
+    <plurals name="texto_edad">
+        <item quantity="one">Tienes %1$d año</item>
+        <item quantity="other">Tienes %1$d años</item>
+    </plurals>
+
+    <!-- Los 12 signos. El ORDEN importa: la posición 0 es Aries y la 11 es Piscis,
+         igual que el array de imágenes de ResultadoActivity.java. -->
+    <string-array name="signos">
+        <item>Aries</item>        <!-- 0 -->
+        <item>Tauro</item>        <!-- 1 -->
+        <item>Géminis</item>      <!-- 2 -->
+        <item>Cáncer</item>       <!-- 3 -->
+        <item>Leo</item>          <!-- 4 -->
+        <item>Virgo</item>        <!-- 5 -->
+        <item>Libra</item>        <!-- 6 -->
+        <item>Escorpio</item>     <!-- 7 -->
+        <item>Sagitario</item>    <!-- 8 -->
+        <item>Capricornio</item>  <!-- 9 -->
+        <item>Acuario</item>      <!-- 10 -->
+        <item>Piscis</item>       <!-- 11 -->
+    </string-array>
 </resources>
