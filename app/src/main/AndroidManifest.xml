@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <application
         android:allowBackup="true"
@@ -11,20 +10,22 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.MyZodiac">
+        <!-- ↑ label = nombre "MyZodiac" · icon/roundIcon = icono · theme = NUESTRO TEMA para toda la app -->
+
+        <!-- Pantalla 2: la añadió Android Studio en el Paso 7.
+             exported="false" → solo la puede abrir nuestra propia app -->
+        <activity
+            android:name=".ResultadoActivity"
+            android:exported="false" />
+
+        <!-- Pantalla 1: la única con MAIN + LAUNCHER = se abre al tocar el icono -->
         <activity
             android:name=".MainActivity"
-            android:exported="true"
-            android:windowSoftInputMode="adjustResize">
+            android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-        <activity
-            android:name=".ResultadoActivity"
-            android:exported="false"
-            android:windowSoftInputMode="adjustResize" />
     </application>
-
 </manifest>
